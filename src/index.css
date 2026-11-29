@@ -11,3 +11,4 @@
 
 .brand-mark img{mask-image:none;-webkit-mask-image:none}
 .food{overflow:hidden;background:#222}.food img{width:100%;height:100%;min-height:580px;object-fit:cover;display:block;animation:food-enter .45s ease both}.chips button{border:1px solid #aaa;border-radius:40px;padding:10px 15px;font-size:14px;background:transparent;color:#111;cursor:pointer;transition:background .2s,color .2s,transform .2s}.chips button:hover,.chips button[aria-pressed="true"]{background:#111;color:#fff}.chips button:hover{transform:translateY(-4px)}.chips button:focus-visible{outline:3px solid #ed2c27;outline-offset:3px}@keyframes food-enter{from{opacity:.25;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}@media(max-width:850px){.food img{min-height:450px}}@media(max-width:500px){.food img{min-height:330px}}@media(prefers-reduced-motion:reduce){.food img{animation:none}}
+.logo-story-loading{min-height:100vh;background:#0c090a}
