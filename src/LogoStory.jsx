@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import './LogoStory.css';
 
-const items=[['Your caf\u00e9 or restaurant','The story starts with your business.'],['Postmora','We plan, create and manage.'],['Instagram','Posts and reels bring your brand to life.'],['Ads & website','Extra reach and a home for your brand.'],['Your customers','More people discover your place.']];
+const items=[['Your business','The story starts with your business.'],['Postmora','We plan, create and manage.'],['Instagram','Posts and reels bring your brand to life.'],['Ads & website','Extra reach and a home for your brand.'],['Your customers','More people discover your place.']];
 export default function LogoStory(){const ref=useRef(null);useEffect(()=>{const root=ref.current;
 
 
